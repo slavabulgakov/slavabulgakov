@@ -27,38 +27,6 @@ Result-oriented iOS developer with **10+ years of experience**. I've worked in l
 
 ---
 
-## 💼 Experience
-
-### Senior iOS Developer · CHECK24
-*September 2022 — Present · Frankfurt, Germany*
-
-- Improved the insurance application flow, **reducing user drop-off from 30% to 15%**
-- Optimized search performance, **results load 1.5x faster**
-- Developed and maintained a high-traffic iOS app with **5M+ downloads**
-- Delivered production features used by **hundreds of thousands of daily active users**
-- Improved stability and performance through unit testing and refactoring
-- Worked closely with product managers, designers, and QA engineers
-
-### Senior iOS Developer · BTSDigital
-*April 2018 — July 2022 · Astana, Kazakhstan*
-
-- Developed and maintained **Aitu**, an instant messenger with **700K+ monthly active users**
-- Built the music feature from scratch, which **tripled average session time**
-- Built audio and video calling from scratch using **WebRTC**
-
-### iOS Developer · EPAM Systems
-*September 2015 — October 2017 · Saint Petersburg, Russia*
-
-- Developed and supported the video streaming app **Horizon Go** and the cosmetics shopping app **L'Etoile**
-
----
-
-## 🎓 Education
-
-**Ufa State Aviation Technical University** — Computer Science (Software Development and Computer Networks), 2009
-
----
-
 ## 📫 Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sviatoslav-bulgakov-61823121)
