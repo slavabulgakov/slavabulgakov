@@ -7,8 +7,6 @@
 ![iOS](https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white)
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat&logo=xcode&logoColor=white)
 
-Result-oriented iOS developer with **10+ years of experience**. I've worked in large teams on high-traffic consumer apps, from instant messaging with real-time calls to insurance and price-comparison products with millions of downloads.
-
 ---
 
 ## 🛠 Skills
